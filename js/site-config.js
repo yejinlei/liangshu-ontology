@@ -18,23 +18,15 @@ window.SITE = {
   ],
   "bodies": [
     [
-      "benji",
-      "本纪"
-    ],
-    [
-      "shu",
-      "书"
-    ],
-    [
       "juan",
       "卷"
     ]
   ],
   "chapterWord": "篇",
-  "catalogTitle": "共 86 篇目录",
+  "catalogTitle": "共 91 篇目录",
   "readerTabLabel": "篇",
   "seriesTitle": "二十四史深度本体论",
-  "totalChapters": 86,
+  "totalChapters": 91,
   "totalVolumes": 56,
   "heroMetaBase": "6 轴 × 7 层正交本体",
   "bodyNote": "姚氏父子相继纂成，记梁五十六年。",
