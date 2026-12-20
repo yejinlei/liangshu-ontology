@@ -20,13 +20,18 @@ window.SITE = {
     [
       "juan",
       "卷"
+    ],
+    [
+      "zh_extra",
+      "白话附编"
     ]
   ],
   "chapterWord": "篇",
-  "catalogTitle": "共 91 篇目录",
+  "catalogTitle": "共 6 卷 · 白话附编 85 篇",
   "readerTabLabel": "篇",
+  "zhExtra": 85,
   "seriesTitle": "二十四史深度本体论",
-  "totalChapters": 91,
+  "totalChapters": 6,
   "totalVolumes": 56,
   "heroMetaBase": "6 轴 × 7 层正交本体",
   "bodyNote": "姚氏父子相继纂成，记梁五十六年。",
